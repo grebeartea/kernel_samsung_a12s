@@ -1,3 +1,6 @@
 [submodule "KernelSU"]
 	path = KernelSU
 	url = git@github.com:Baka-SU/BakaSU.git
+[submodule "NoMount"]
+	path = NoMount
+	url = git@github.com:maxsteeel/nomount.git
